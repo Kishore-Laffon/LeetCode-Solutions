@@ -13,4 +13,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/Kishore-Laffon/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
+## Array
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Kishore-Laffon/LeetCode-Solutions/tree/master/0704-binary-search) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Kishore-Laffon/LeetCode-Solutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
